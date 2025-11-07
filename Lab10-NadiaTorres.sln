@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab10-NadiaTorres.API", "Lab10-NadiaTorres.API\Lab10-NadiaTorres.API.csproj", "{9ED21CC6-78E1-4B76-82DB-4D5D8A51A043}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab10-NadiaTorres.Application", "Lab10-NadiaTorres.Application\Lab10-NadiaTorres.Application.csproj", "{C123BA0A-D83D-40D6-BA34-C2C54A2DC3FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab10-NadiaTorres.Domain", "Lab10-NadiaTorres.Domain\Lab10-NadiaTorres.Domain.csproj", "{9920984B-4873-4E08-8174-6BC5139D8058}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab10-NadiaTorres.Infrastructure", "Lab10-NadiaTorres.Infrastructure\Lab10-NadiaTorres.Infrastructure.csproj", "{DA00E8FC-320C-480F-8C7E-84FE885BDE95}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9ED21CC6-78E1-4B76-82DB-4D5D8A51A043}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ED21CC6-78E1-4B76-82DB-4D5D8A51A043}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ED21CC6-78E1-4B76-82DB-4D5D8A51A043}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ED21CC6-78E1-4B76-82DB-4D5D8A51A043}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C123BA0A-D83D-40D6-BA34-C2C54A2DC3FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C123BA0A-D83D-40D6-BA34-C2C54A2DC3FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C123BA0A-D83D-40D6-BA34-C2C54A2DC3FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C123BA0A-D83D-40D6-BA34-C2C54A2DC3FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9920984B-4873-4E08-8174-6BC5139D8058}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9920984B-4873-4E08-8174-6BC5139D8058}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9920984B-4873-4E08-8174-6BC5139D8058}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9920984B-4873-4E08-8174-6BC5139D8058}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA00E8FC-320C-480F-8C7E-84FE885BDE95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA00E8FC-320C-480F-8C7E-84FE885BDE95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA00E8FC-320C-480F-8C7E-84FE885BDE95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA00E8FC-320C-480F-8C7E-84FE885BDE95}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

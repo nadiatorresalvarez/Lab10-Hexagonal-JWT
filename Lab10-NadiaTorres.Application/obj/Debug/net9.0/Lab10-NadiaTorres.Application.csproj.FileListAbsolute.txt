@@ -1,0 +1,15 @@
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\bin\Debug\net9.0\Lab10-NadiaTorres.Application.deps.json
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\bin\Debug\net9.0\Lab10-NadiaTorres.Application.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\bin\Debug\net9.0\Lab10-NadiaTorres.Application.pdb
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\bin\Debug\net9.0\Lab10-NadiaTorres.Domain.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\bin\Debug\net9.0\Lab10-NadiaTorres.Domain.pdb
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.csproj.AssemblyReference.cache
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.AssemblyInfoInputs.cache
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.AssemblyInfo.cs
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.csproj.CoreCompileInputs.cache
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-Na.722BC8C2.Up2Date
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\refint\Lab10-NadiaTorres.Application.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\Lab10-NadiaTorres.Application.pdb
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Application\obj\Debug\net9.0\ref\Lab10-NadiaTorres.Application.dll

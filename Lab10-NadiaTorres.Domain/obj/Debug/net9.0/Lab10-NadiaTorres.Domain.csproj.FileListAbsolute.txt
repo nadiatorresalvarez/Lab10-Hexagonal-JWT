@@ -1,0 +1,11 @@
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\bin\Debug\net9.0\Lab10-NadiaTorres.Domain.deps.json
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\bin\Debug\net9.0\Lab10-NadiaTorres.Domain.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\bin\Debug\net9.0\Lab10-NadiaTorres.Domain.pdb
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.AssemblyInfoInputs.cache
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.AssemblyInfo.cs
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.csproj.CoreCompileInputs.cache
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\refint\Lab10-NadiaTorres.Domain.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\Lab10-NadiaTorres.Domain.pdb
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.Domain\obj\Debug\net9.0\ref\Lab10-NadiaTorres.Domain.dll
