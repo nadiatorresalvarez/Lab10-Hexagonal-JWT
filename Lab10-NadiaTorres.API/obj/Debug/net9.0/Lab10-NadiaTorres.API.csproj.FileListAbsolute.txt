@@ -68,3 +68,4 @@ D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.API
 D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
 D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.API\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.API\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\tecsup\6to\desarrolloAppEmpresariales\Lab10-NadiaTorres\Lab10-NadiaTorres.API\obj\Debug\net9.0\Lab10-NadiaTorres.API.sourcelink.json

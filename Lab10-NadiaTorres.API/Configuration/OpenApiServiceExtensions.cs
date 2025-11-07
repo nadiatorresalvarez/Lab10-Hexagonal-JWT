@@ -4,41 +4,34 @@ namespace Lab11_NadiaTorres.API.Configuration;
 
 public static class OpenApiServiceExtensions
 {
-    public static IServiceCollection AddCustomOpenApi(this IServiceCollection services)
+    public static IServiceCollection AddCustomSwagger(this IServiceCollection services)
     {
-        services.AddEndpointsApiExplorer();
         services.AddSwaggerGen(options =>
         {
-            options.SwaggerDoc("v1", new OpenApiInfo
-            {
-                Title = "Lab10_NadiaTorres API",
-                Version = "v1"
-            });
+            options.SwaggerDoc("v1", new OpenApiInfo { Title = "Lab10-NadiaTorres API", Version = "v1" });
 
-            // Configuración para soportar JWT en Swagger UI
-            var jwtSecurityScheme = new OpenApiSecurityScheme
+            // Security definition - bearer
+            options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
             {
-                Scheme = "bearer",
-                BearerFormat = "JWT",
+                Description = "JWT Authorization header. Ingresa solo el token JWT (no incluyas la palabra 'Bearer'). Ejemplo: \"eyJhbGciOiJI...\"",
                 Name = "Authorization",
                 In = ParameterLocation.Header,
                 Type = SecuritySchemeType.Http,
-                Description = "Ingrese el token JWT como: Bearer {token}",
-                Reference = new OpenApiReference
-                {
-                    Id = Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme,
-                    Type = ReferenceType.SecurityScheme
-                }
-            };
-
-            options.AddSecurityDefinition(jwtSecurityScheme.Reference.Id, jwtSecurityScheme);
+                Scheme = "bearer",
+                BearerFormat = "JWT"
+            });
 
             options.AddSecurityRequirement(new OpenApiSecurityRequirement
             {
-                { jwtSecurityScheme, System.Array.Empty<string>() }
+                {
+                    new OpenApiSecurityScheme {
+                        Reference = new OpenApiReference { Type = ReferenceType.SecurityScheme, Id = "Bearer" }
+                    },
+                    Array.Empty<string>()
+                }
             });
         });
-        
+
         return services;
     }
 }

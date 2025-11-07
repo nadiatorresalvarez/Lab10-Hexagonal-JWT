@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab10-NadiaTorres.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f003d4649dec5f2815f3df04254ecd77557cadf")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab10-NadiaTorres.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab10-NadiaTorres.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
